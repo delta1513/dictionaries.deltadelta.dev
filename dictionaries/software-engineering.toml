@@ -225,3 +225,12 @@ synonyms = ["Text-to-Speech"]
 
 ["STT"]
 synonyms = ["Speech-to-Text"]
+
+["Auto-Research"]
+
+["QAM"]
+
+["LoRa"]
+
+["Dev"]
+synonyms = ["Development", "Developer"]
