@@ -206,3 +206,22 @@ synonyms = ["Command-line interface", "Command-line"]
 
 ["UI"]
 synonyms = ["User Interface", "Interface"]
+
+["CVI"]
+synonyms = ["Conversational Video Interface"]
+etymology = "https://www.tavus.io/"
+
+["HID"]
+synonyms = ["Human Interface Device"]
+
+["SaaS"]
+synonyms = ["Software as a Service"]
+
+["PaaS"]
+synonyms = ["Platform as a Service"]
+
+["TTS"]
+synonyms = ["Text-to-Speech"]
+
+["STT"]
+synonyms = ["Speech-to-Text"]
